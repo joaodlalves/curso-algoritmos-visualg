@@ -1,13 +1,13 @@
 algoritmo "CNH"
-// Função :
+// FunÃ§Ã£o :
 // Autor :
 // Data : 29/12/2026
-// Seção de Declarações 
+// SeÃ§Ã£o de DeclaraÃ§Ãµes 
 var
    ano, nasc, idade: inteiro
 inicio
       Escreval("-------------------------")
-      Escreval("DEPARTAMENTO DE TRÂNSITO")
+      Escreval("DEPARTAMENTO DE TRÃ‚NSITO")
       Escreval("-------------------------")
       Escreva("Ano atual (yyyy): ")
       Leia(ano)
