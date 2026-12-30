@@ -1,8 +1,8 @@
 algoritmo "triangulos"
-// FunÁ„o :
+// Fun√ß√£o :
 // Autor :
 // Data : 22/12/2026
-// SeÁ„o de DeclaraÁıes 
+// Se√ß√£o de Declara√ß√µes 
 var
 L1, L2, L3: REAL
 EQ, ES, TRI: LOGICO
@@ -17,6 +17,6 @@ TRI <- (L1<L2+L3) e (L2<L1+L3) e (L3<L1+L2)
 EQ <- (L1=L2) e (L2=L3)
 ES <- (L1<>L2) e (L2<>L3) e (L1<>L3)
 Escreval("Pode formar um TRIANGULO? ", TRI)
-Escreval("O tri‚ngulo È EQUILATERO? ", EQ)
-Escreval("O tri‚ngulo È ESCALENO? ", ES)
+Escreval("O tri√¢ngulo √© EQUILATERO? ", EQ)
+Escreval("O tri√¢ngulo √© ESCALENO? ", ES)
 fimalgoritmo
