@@ -1,8 +1,8 @@
 algoritmo "CalculoIMC"
-// Função :
+// FunÃ§Ã£o :
 // Autor :
 // Data : 29/12/2026
-// Seção de Declarações 
+// SeÃ§Ã£o de DeclaraÃ§Ãµes 
 var
    M, A, IMC: REAL
 inicio
@@ -13,8 +13,8 @@ inicio
       IMC <- M / (A ^ 2)
       Escreval("IMC: ", IMC:5:2)
       Se (IMC >= 18.5) e (IMC <= 25) entao
-         Escreval("Parabéns! Você está no seu peso ideal.")
+         Escreval("ParabÃ©ns! VocÃª estÃ¡ no seu peso ideal.")
       senao
-         Escreval("Você não está na faixa de peso ideal.")
+         Escreval("VocÃª nÃ£o estÃ¡ na faixa de peso ideal.")
       FimSe
 fimalgoritmo
