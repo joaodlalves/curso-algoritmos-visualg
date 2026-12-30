@@ -1,17 +1,17 @@
 algoritmo "emprestimo"
-// Função :
+// FunÃ§Ã£o :
 // Autor :
 // Data : 29/12/2026
-// Seção de Declarações 
+// SeÃ§Ã£o de DeclaraÃ§Ãµes 
 var
    emprestimo, juros, parcelas, total, valor_par: real
 inicio
-      Escreva("Qual o valor do empréstimo? R$ ")
+      Escreva("Qual o valor do emprÃ©stimo? R$ ")
       Leia(emprestimo)
       juros <- emprestimo * 0.20
-      Escreva("Em quantas parcelas irá pagar o empréstimo? ")
+      Escreva("Em quantas parcelas irÃ¡ pagar o emprÃ©stimo? ")
       Leia(parcelas)
       total <- emprestimo + juros
       valor_par <- total/parcelas
-      Escreva("Então irei pagar R$ ", total, " em ", parcelas, " parcelas de R$ ", valor_par)
+      Escreva("EntÃ£o irei pagar R$ ", total, " em ", parcelas, " parcelas de R$ ", valor_par)
 fimalgoritmo
