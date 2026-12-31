@@ -1,8 +1,8 @@
 algoritmo "MediaEscolar"
-// Função :
+// FunÃ§Ã£o :
 // Autor :
 // Data : 31/12/2026
-// Seção de Declarações 
+// SeÃ§Ã£o de DeclaraÃ§Ãµes 
 var
    N1, N2, M: Real
 inicio
@@ -11,12 +11,12 @@ inicio
       Escreva("Segunda nota: ")
       Leia(N2)
       M <- (N1 + N2) / 2
-      Escreval("A média do aluno foi: ", M:4:2)
+      Escreval("A mÃ©dia do aluno foi: ", M:4:2)
       Se (M >= 7) entao
          Escreval("Aluno APROVADO")
       senao
          Se (M >= 5) e (M < 7) entao
-            Escreval("Aluno em RECUPERAÇÃO")
+            Escreval("Aluno em RECUPERAÃ‡ÃƒO")
          senao
             Escreval("Aluno REPROVADO")
          FimSE
