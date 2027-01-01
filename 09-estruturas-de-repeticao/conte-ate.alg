@@ -4,7 +4,7 @@ var
    contador, valor, salto: Inteiro
 inicio
       contador <- 0
-      Escreva("Quer contar até quanto? ")
+      Escreva("Quer contar atÃ© quanto? ")
       Leia(valor)
       Escreva("De quanto em quanto? ")
       Leia(salto)
